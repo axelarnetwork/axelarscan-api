@@ -630,9 +630,9 @@
         },
         "endpoints": {
           "lcd": [
-            "https://lcd-axelar.imperator.co",
             "https://axelar-lcd.qubelabs.io",
-            "https://axelar-api.polkachu.com"
+            "https://axelar-api.polkachu.com",
+            "https://axelar-rest.publicnode.com"
           ],
           "timeout": {
             "lcd": 3000
@@ -666,10 +666,8 @@
         "endpoints": {
           "lcd": [
             "https://lcd.osmosis.zone",
-            "https://rest-osmosis.ecostake.com",
             "https://osmosis-api.polkachu.com",
-            "https://lcd-osmosis.imperator.co",
-            "https://lcd-osmosis.blockapsis.com"
+            "https://osmosis-rest.publicnode.com"
           ],
           "timeout": {
             "lcd": 3000
@@ -703,11 +701,9 @@
         "chain_name": "cosmoshub",
         "endpoints": {
           "lcd": [
-            "https://cosmos-lcd.quickapi.com",
-            "https://lcd-cosmos.imperator.co",
-            "https://lcd-cosmoshub.whispernode.com",
             "https://cosmos-api.polkachu.com",
-            "https://lcd.cosmos.dragonstake.io"
+            "https://cosmos-rest.publicnode.com",
+            "https://rest.lavenderfive.com/cosmoshub"
           ],
           "timeout": {
             "lcd": 3000
@@ -741,10 +737,9 @@
         "chain_name": "juno",
         "endpoints": {
           "lcd": [
-            "https://lcd-juno.imperator.co",
             "https://juno-api.polkachu.com",
-            "https://lcd-juno.whispernode.com",
-            "https://lcd-juno.itastakers.com"
+            "https://juno-rest.publicnode.com",
+            "https://api.juno.validatus.com"
           ],
           "timeout": {
             "lcd": 3000
@@ -778,7 +773,7 @@
         "chain_id": "emoney-3",
         "chain_name": "e-money",
         "endpoints": {
-          "lcd": ["https://emoney.validator.network/api"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -812,10 +807,9 @@
         "chain_name": "injective",
         "endpoints": {
           "lcd": [
-            "https://injective-api.lavenderfive.com",
             "https://injective-api.polkachu.com",
             "https://sentry.lcd.injective.network",
-            "https://public.lcd.injective.network"
+            "https://injective-rest.publicnode.com"
           ],
           "timeout": {
             "lcd": 3000
@@ -849,10 +843,7 @@
         "chain_id": "crescent-1",
         "chain_name": "crescent",
         "endpoints": {
-          "lcd": [
-            "https://crescent-api.polkachu.com",
-            "https://mainnet.crescent.network:1317"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -885,12 +876,7 @@
         "chain_id": "kaiyo-1",
         "chain_name": "kujira",
         "endpoints": {
-          "lcd": [
-            "https://lcd.kaiyo.kujira.setten.io",
-            "https://kujira-api.ibs.team",
-            "https://api-kujira.starsquid.io",
-            "https://kujira-api.polkachu.com"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -922,11 +908,7 @@
         "chain_id": "secret-4",
         "chain_name": "secret-snip",
         "endpoints": {
-          "lcd": [
-            "https://secret-rest-sl.norm.io",
-            "https://secretnetwork-lcd.stakely.io",
-            "https://secret-4.api.trivium.network:1317"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -959,11 +941,7 @@
         "chain_id": "secret-4",
         "chain_name": "secret",
         "endpoints": {
-          "lcd": [
-            "https://secret-rest-sl.norm.io",
-            "https://secretnetwork-lcd.stakely.io",
-            "https://secret-4.api.trivium.network:1317"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -997,11 +975,8 @@
         "chain_name": "sei",
         "endpoints": {
           "lcd": [
-            "https://sei-rest.brocha.in",
             "https://rest.sei-apis.com",
-            "https://sei-api.lavenderfive.com",
             "https://api-sei.stingray.plus",
-            "https://lcd-sei.whispernode.com",
             "https://sei-api.polkachu.com"
           ],
           "timeout": {
@@ -1036,12 +1011,7 @@
         "chain_id": "stargaze-1",
         "chain_name": "stargaze",
         "endpoints": {
-          "lcd": [
-            "https://lcd-stargaze.imperator.co",
-            "https://stargaze-api.polkachu.com",
-            "https://api-stargaze.ezstaking.dev",
-            "https://stargaze-api.ibs.team"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -1074,12 +1044,7 @@
         "chain_id": "mantle-1",
         "chain_name": "assetmantle",
         "endpoints": {
-          "lcd": [
-            "https://assetmantle-api.polkachu.com",
-            "https://rest.assetmantle.one",
-            "https://rest-assetmantle.ecostake.com",
-            "https://api.assetmantle.nodestake.top"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -1147,12 +1112,7 @@
         "chain_id": "kichain-2",
         "chain_name": "ki",
         "endpoints": {
-          "lcd": [
-            "https://api-mainnet.blockchain.ki",
-            "https://lcd-kichain.imperator.co",
-            "https://api.kichain.chaintools.tech",
-            "https://kichain-api.polkachu.com"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -1185,12 +1145,7 @@
         "chain_id": "evmos_9001-2",
         "chain_name": "evmos",
         "endpoints": {
-          "lcd": [
-            "https://evmos-api.polkachu.com",
-            "https://lcd-evmos.imperator.co",
-            "https://evmos-api.lavenderfive.com",
-            "https://rest-evmos.ecostake.com"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -1223,7 +1178,7 @@
         "chain_id": "xstaxy-1",
         "chain_name": "aura",
         "endpoints": {
-          "lcd": ["https://lcd.aura.network"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -1255,12 +1210,7 @@
         "chain_id": "comdex-1",
         "chain_name": "comdex",
         "endpoints": {
-          "lcd": [
-            "https://comdex-api.polkachu.com",
-            "https://lcd-comdex.imperator.co",
-            "https://api.comdex.chaintools.tech",
-            "https://rest.comdex.one"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -1295,7 +1245,7 @@
           "lcd": [
             "https://rest.core.persistence.one",
             "https://persistence-api.polkachu.com",
-            "https://persistence-api.kleomedes.network"
+            "https://api.persistence.validatus.com"
           ],
           "timeout": {
             "lcd": 3000
@@ -1330,7 +1280,8 @@
         "endpoints": {
           "lcd": [
             "https://rest-regen.ecostake.com",
-            "https://regen.stakesystems.io"
+            "https://regen-api.polkachu.com",
+            "https://api.regen.validatus.com"
           ],
           "timeout": {
             "lcd": 3000
@@ -1364,10 +1315,7 @@
         "chain_id": "umee-1",
         "chain_name": "umee",
         "endpoints": {
-          "lcd": [
-            "https://umee-api.polkachu.com",
-            "https://umee-lcd.quantnode.tech"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -1401,9 +1349,7 @@
         "endpoints": {
           "lcd": [
             "https://agoric-api.polkachu.com",
-            "https://main.api.agoric.net",
-            "https://agoric.api.kjnodes.com",
-            "https://api.agoric.nodestake.top"
+            "https://main.api.agoric.net"
           ],
           "timeout": {
             "lcd": 3000
@@ -1473,10 +1419,7 @@
         "chain_name": "acre",
         "aliases": ["acrechain"],
         "endpoints": {
-          "lcd": [
-            "https://lcd-acre.synergynodes.com",
-            "https://rest.acre.tcnetwork.io"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -1508,14 +1451,7 @@
         "chain_id": "stride-1",
         "chain_name": "stride",
         "endpoints": {
-          "lcd": [
-            "https://stride-api.polkachu.com",
-            "https://stride-api.lavenderfive.com",
-            "https://stride.api.kjnodes.com",
-            "https://lcd-stride.whispernode.com",
-            "https://api-stride.pupmos.network",
-            "https://stride-api.stakeandrelax.net"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -1547,12 +1483,7 @@
         "chain_id": "carbon-1",
         "chain_name": "carbon",
         "endpoints": {
-          "lcd": [
-            "https://api.carbon.network",
-            "https://rest.lavenderfive.com/carbon",
-            "https://rest.carbon.blockhunters.org",
-            "https://rest.carbon.bh.rocks"
-          ],
+          "lcd": ["https://api.carbon.network"],
           "timeout": {
             "lcd": 3000
           }
@@ -1584,10 +1515,9 @@
         "chain_name": "sommelier",
         "endpoints": {
           "lcd": [
-            "https://lcd-sommelier.imperator.co",
             "https://sommelier-api.polkachu.com",
             "https://rest.cosmos.directory/sommelier",
-            "https://api-sommelier.pupmos.network"
+            "https://api.sommelier.validatus.com"
           ],
           "timeout": {
             "lcd": 3000
@@ -1621,9 +1551,9 @@
         "chain_name": "neutron",
         "endpoints": {
           "lcd": [
-            "https://rest-kralum.neutron-1.neutron.org",
-            "https://neutron-api.lavenderfive.com",
-            "https://api.novel.remedy.tm.p2p.org"
+            "https://neutron-api.polkachu.com",
+            "https://neutron-api.stakeandrelax.net",
+            "https://rest-archive.neutron.solva.solutions"
           ],
           "timeout": {
             "lcd": 3000
@@ -1657,14 +1587,7 @@
         "chain_id": "reb_1111-1",
         "chain_name": "rebus",
         "endpoints": {
-          "lcd": [
-            "https://rebus.api.m.stavr.tech",
-            "https://api-1.rebus.nodes.guru",
-            "https://api.mainnet.rebus.money:1317",
-            "https://rebus-mainnet-lcd.autostake.com",
-            "https://rebus-rest.brocha.in",
-            "https://rebus-rest.publicnode.com"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -1698,7 +1621,8 @@
         "endpoints": {
           "lcd": [
             "https://api.mainnet.archway.io",
-            "https://m-archway.api.utsa.tech"
+            "https://api-archway.mzonder.com",
+            "https://api.archway.validatus.com"
           ],
           "timeout": {
             "lcd": 3000
@@ -1734,8 +1658,8 @@
         "endpoints": {
           "lcd": [
             "https://api.provenance.io",
-            "https://api-provenance.takeshi.team",
-            "https://provenance-api.ibs.team"
+            "https://provenance-api.polkachu.com",
+            "https://provenance-api.highstakes.ch"
           ],
           "timeout": {
             "lcd": 3000
@@ -1769,10 +1693,9 @@
         "chain_name": "ixo",
         "endpoints": {
           "lcd": [
-            "https://ixo-api.ibs.team",
             "https://impacthub.ixo.world/rest",
-            "https://impacthub-api.lavenderfive.com",
-            "https://proxies.sifchain.finance/api/impacthub-3/rest"
+            "https://ixo.api.m.stavr.tech",
+            "https://ixo-api.bluestake.net"
           ],
           "timeout": {
             "lcd": 3000
@@ -1806,10 +1729,7 @@
         "chain_id": "migaloo-1",
         "chain_name": "migaloo",
         "endpoints": {
-          "lcd": [
-            "https://migaloo-api.polkachu.com",
-            "https://migaloo-api.lavenderfive.com"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -1841,10 +1761,7 @@
         "chain_id": "teritori-1",
         "chain_name": "teritori",
         "endpoints": {
-          "lcd": [
-            "https://teritori-api.lavenderfive.com",
-            "https://teritori-api.polkachu.com"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -1913,9 +1830,7 @@
           "lcd": [
             "https://celestia-api.polkachu.com",
             "https://public-celestia-lcd.numia.xyz",
-            "https://celestia-rest.mesa.newmetric.xyz",
-            "https://api.lunaroasis.net",
-            "https://api.celestia.nodestake.top"
+            "https://api.celestia.mainnet.dteam.tech"
           ],
           "timeout": {
             "lcd": 3000
@@ -1950,7 +1865,7 @@
         "chain_name": "ojo",
         "unstable": true,
         "endpoints": {
-          "lcd": ["https://api.agamotto-val-stage-0.ojo.network"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -1983,14 +1898,9 @@
         "chain_name": "chihuahua",
         "endpoints": {
           "lcd": [
-            "https://chihuahua-api.polkachu.com",
             "https://api.chihuahua.wtf",
-            "https://rest-chihuahua.ecostake.com",
-            "https://chihuahua-api.lavenderfive.com",
-            "https://chihuahua-api.kleomedes.network",
-            "https://api-chihuahua.pupmos.network",
-            "https://chihuahua-mainnet-lcd.autostake.com",
-            "https://chihuahua-rest.publicnode.com"
+            "https://api.chihuahua.validatus.com",
+            "https://chihuahua.api.pocket.network"
           ],
           "timeout": {
             "lcd": 3000
@@ -2026,8 +1936,7 @@
           "lcd": [
             "https://ssc-lcd.sagarpc.io",
             "https://saga-rest.publicnode.com",
-            "https://api.saga.nodestake.org",
-            "https://saga.api.kjnodes.com"
+            "https://api.saga.nodestake.org"
           ],
           "timeout": {
             "lcd": 3000
@@ -2062,7 +1971,8 @@
         "endpoints": {
           "lcd": [
             "https://dymension-api.polkachu.com",
-            "https://dymension-api.lavenderfive.com"
+            "https://rest.lavenderfive.com/dymension",
+            "https://api-dymension.mzonder.com"
           ],
           "timeout": {
             "lcd": 3000
@@ -2095,7 +2005,7 @@
         "chain_id": "fxcore",
         "chain_name": "fxcore",
         "endpoints": {
-          "lcd": ["https://fx-rest.functionx.io:1317"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -2129,8 +2039,8 @@
         "endpoints": {
           "lcd": [
             "https://lcd.c4e.io",
-            "https://chain4energy-mainnet-lcd.autostake.com",
-            "https://c4e.api.m.stavr.tech"
+            "https://api-c4e.mzonder.com",
+            "https://api.c4e.mainnet.dteam.tech"
           ],
           "timeout": {
             "lcd": 3000
@@ -2164,9 +2074,9 @@
         "chain_name": "bitsong",
         "endpoints": {
           "lcd": [
-            "https://bitsong-api.polkachu.com",
             "https://lcd.explorebitsong.com",
-            "https://api.bitsong.quokkastake.io"
+            "https://api.bitsong.validatus.com",
+            "https://bitsong-api.bluestake.net"
           ],
           "timeout": {
             "lcd": 3000
@@ -2201,11 +2111,9 @@
         "chain_name": "nolus",
         "endpoints": {
           "lcd": [
-            "https://rest.lavenderfive.com/nolus",
             "https://nolus.api.liveraven.net",
-            "https://rest-nolus.architectnodes.com",
-            "https://nolus-rest.publicnode.com",
-            "https://nolus-api.ibs.team"
+            "https://nolus-api.polkachu.com",
+            "https://api.nolus.validatus.com"
           ],
           "timeout": {
             "lcd": 3000
@@ -2239,11 +2147,8 @@
         "endpoints": {
           "lcd": [
             "https://lava-api.w3coins.io",
-            "https://lava-api.ibs.team",
-            "https://api.lava-mainnet-1.lava.aviaone.com",
-            "https://lava-rest.publicnode.com",
-            "https://lava.api.m.stavr.tech",
-            "https://lava.api-archive.m.stavr.tech"
+            "https://lava-api.polkachu.com",
+            "https://lava-mainnet-api.crouton.digital"
           ],
           "timeout": {
             "lcd": 3000
@@ -2275,7 +2180,11 @@
         "chain_id": "xion-mainnet-1",
         "chain_name": "xion",
         "endpoints": {
-          "lcd": ["https://api.xion-mainnet-1.burnt.com"],
+          "lcd": [
+            "https://api.xion-mainnet-1.burnt.com",
+            "https://verona-api.polkachu.com",
+            "https://xion-mainnet-api.itrocket.net"
+          ],
           "timeout": {
             "lcd": 3000
           }
@@ -2308,10 +2217,7 @@
         "chain_id": "elys-1",
         "chain_name": "elys",
         "endpoints": {
-          "lcd": [
-            "https://api.elys.network",
-            "https://elys-mainnet-api.itrocket.net"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -2343,7 +2249,11 @@
         "chain_id": "allora-mainnet-1",
         "chain_name": "allora",
         "endpoints": {
-          "lcd": ["https://allora-api.mainnet.allora.network"],
+          "lcd": [
+            "https://allora-api.mainnet.allora.network",
+            "https://allora-api.polkachu.com",
+            "https://rest.lavenderfive.com/allora"
+          ],
           "timeout": {
             "lcd": 3000
           }
@@ -2412,7 +2322,8 @@
         "endpoints": {
           "lcd": [
             "https://babylon-api.polkachu.com",
-            "https://babylon.nodes.guru/api"
+            "https://babylon-rest.publicnode.com",
+            "https://rest.lavenderfive.com/babylon"
           ],
           "timeout": {
             "lcd": 3000
@@ -2446,10 +2357,9 @@
         "chain_name": "jackal",
         "endpoints": {
           "lcd": [
-            "https://api.jackalprotocol.com",
-            "https://jackal-api.polkachu.com",
-            "https://m-jackal.api.utsa.tech",
-            "https://jackal-mainnet-lcd.autostake.com"
+            "https://api.jackal.nodestake.org",
+            "https://jackal-api.stakeandrelax.net",
+            "https://jackal.api.pocket.network"
           ],
           "timeout": {
             "lcd": 3000
@@ -2483,9 +2393,9 @@
         "no_alert_tvl": true,
         "endpoints": {
           "lcd": [
-            "https://phoenix-lcd.terra.dev",
-            "https://lcd-terra.imperator.co",
-            "https://terra-api.polkachu.com"
+            "https://terra-api.polkachu.com",
+            "https://terra-rest.publicnode.com",
+            "https://terra-api.cosmosrescue.dev:8443"
           ],
           "timeout": {
             "lcd": 3000
@@ -2519,10 +2429,9 @@
         "aliases": ["terra classic"],
         "endpoints": {
           "lcd": [
-            "https://columbus-lcd.terra.dev",
             "https://terra-classic-lcd.publicnode.com",
-            "https://terraclassic-mainnet-lcd.autostake.com",
-            "https://lcd.terra.dev"
+            "https://lcd.terra-classic.hexxagon.io",
+            "https://api-lunc-lcd.binodes.com"
           ],
           "timeout": {
             "lcd": 3000
@@ -2556,7 +2465,9 @@
         "endpoints": {
           "lcd": [
             "https://public-zigchain-lcd.numia.xyz",
-            "https://api.zigchain.com"
+            "https://api.zigchain.com",
+            "https://api.zigchain.nodestake.org",
+            "https://zigchain-api.stakeandrelax.net"
           ],
           "timeout": {
             "lcd": 3000
@@ -3627,7 +3538,8 @@
         "endpoints": {
           "lcd": [
             "https://axelar-testnet-lcd.qubelabs.io",
-            "https://services.staketab.com/axelar-testnet-1-api"
+            "https://axelar-testnet-api.polkachu.com",
+            "https://axelartest.lcd.quantnode.xyz"
           ],
           "timeout": {
             "lcd": 3000
@@ -3659,7 +3571,7 @@
         "chain_id": "osmo-test-5",
         "chain_name": "osmosis-7",
         "endpoints": {
-          "lcd": ["https://lcd.osmotest5.osmosis.zone"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -3691,7 +3603,7 @@
         "chain_id": "vega-testnet",
         "chain_name": "cosmoshub",
         "endpoints": {
-          "lcd": ["https://rest.sentry-01.theta-testnet.polypore.xyz"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -3722,11 +3634,7 @@
       "juno": {
         "chain_name": "juno",
         "endpoints": {
-          "lcd": [
-            "https://api.uni.junonetwork.io",
-            "https://juno-testnet-api.polkachu.com",
-            "https://lcd.uni.juno.deuslabs.fi"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -3758,7 +3666,7 @@
         "chain_id": "mooncat-1-1",
         "chain_name": "crescent",
         "endpoints": {
-          "lcd": ["https://testnet-endpoint.crescent.network/api/crescent"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -3790,10 +3698,7 @@
         "chain_id": "harpoon-4",
         "chain_name": "kujira",
         "endpoints": {
-          "lcd": [
-            "https://kujira-testnet-api.polkachu.com",
-            "https://test-lcd-kujira.mintthemoon.xyz"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -3824,7 +3729,7 @@
         "chain_id": "secret-4",
         "chain_name": "secret",
         "endpoints": {
-          "lcd": ["https://pulsar.lcd.secretnodes.com"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -3855,7 +3760,7 @@
         "chain_id": "secret-snip-4",
         "chain_name": "secret snip",
         "endpoints": {
-          "lcd": ["https://pulsar.lcd.secretnodes.com"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -3886,10 +3791,7 @@
         "chain_id": "atlantic-1",
         "chain_name": "sei-2",
         "endpoints": {
-          "lcd": [
-            "https://rest.atlantic-2.seinetwork.io",
-            "https://sei-testnet-2-rest.brocha.in"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -3952,10 +3854,7 @@
         "chain_id": "evmos_9000-4",
         "chain_name": "evmos",
         "endpoints": {
-          "lcd": [
-            "https://evmos.test.api.coldyvalidator.net",
-            "https://evmos-testnet-api.polkachu.com"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -3987,7 +3886,7 @@
         "chain_id": "euphoria-2",
         "chain_name": "aura",
         "endpoints": {
-          "lcd": ["https://lcd.serenity.aura.network"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4018,7 +3917,7 @@
         "chain_id": "comdex-test2",
         "chain_name": "comdex-2",
         "endpoints": {
-          "lcd": ["https://meteor.rest.comdex.one"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4049,10 +3948,7 @@
         "chain_id": "test-core-1",
         "chain_name": "persistence",
         "endpoints": {
-          "lcd": [
-            "https://rest.testnet.persistence.one",
-            "https://persistence-testnet-rpc.allthatnode.com:1317"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4084,7 +3980,7 @@
         "chain_id": "canon-4",
         "chain_name": "umee",
         "endpoints": {
-          "lcd": ["https://canon-4.api.network.umee.cc"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4147,7 +4043,7 @@
         "chain_id": "cube_47-5",
         "chain_name": "xpla",
         "endpoints": {
-          "lcd": ["https://cube-lcd.xpla.dev"],
+          "lcd": ["https://cube-lcd.xpla.dev", "https://cube-lcd.xpla.io"],
           "timeout": {
             "lcd": 3000
           }
@@ -4179,11 +4075,7 @@
         "chain_name": "acre",
         "aliases": ["acrechain"],
         "endpoints": {
-          "lcd": [
-            "https://lcd-testnet2-acre.synergynodes.com",
-            "https://rest.testnet.acrescan.com",
-            "https://api-t.acre.nodestake.top"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4214,7 +4106,7 @@
         "chain_id": "xion-testnet-1",
         "chain_name": "burnt-2",
         "endpoints": {
-          "lcd": ["https://api.xion-testnet-1.burnt.com"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4245,9 +4137,7 @@
         "deprecated": true,
         "chain_name": "carbon",
         "endpoints": {
-          "lcd": [
-            "https://api.carbon-2.burnt.com/9909089ac2fa57a8f5661976ad0bcb3f0629372e5afa131e2e29e737588e505f"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4278,7 +4168,7 @@
         "chain_id": "odin-testnet-havi-1",
         "chain_name": "odin",
         "endpoints": {
-          "lcd": ["https://node.odin-freya-website.odinprotocol.io/a/api"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4309,7 +4199,7 @@
         "chain_id": "chardonnay",
         "chain_name": "sommelier",
         "endpoints": {
-          "lcd": ["http://chardonnay0.somm.fi:1317"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4340,11 +4230,7 @@
         "chain_id": "pion-1",
         "chain_name": "neutron",
         "endpoints": {
-          "lcd": [
-            "https://rest-palvus.pion-1.ntrn.tech",
-            "https://cosmo-sand-box.vercel.app/api/rest",
-            "https://api.baryon.remedy.tm.p2p.org"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4438,7 +4324,7 @@
         "chain_id": "teritori-test-6",
         "chain_name": "teritori-2",
         "endpoints": {
-          "lcd": ["https://rest.testnet.teritori.com"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4469,7 +4355,7 @@
         "chain_id": "haqq_54211-3",
         "chain_name": "haqq",
         "endpoints": {
-          "lcd": ["https://rest.cosmos.testedge2.haqq.network"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4500,7 +4386,7 @@
         "chain_id": "mocha-4",
         "chain_name": "celestia",
         "endpoints": {
-          "lcd": ["https://rest-celestia-mocha.architectnodes.com"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4532,10 +4418,7 @@
         "chain_id": "elystestnet-1",
         "chain_name": "elys",
         "endpoints": {
-          "lcd": [
-            "https://api.testnet.elys.network",
-            "https://elys-testnet-api.itrocket.net"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4566,7 +4449,7 @@
         "chain_id": "agamotto",
         "chain_name": "ojo",
         "endpoints": {
-          "lcd": ["https://api.ditto-val-stage-0.ojo.network"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4597,7 +4480,7 @@
         "chain_id": "ssc-testnet-1",
         "chain_name": "saga",
         "endpoints": {
-          "lcd": ["https://testnet-ssc-lcd.sagarpc.io"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4629,7 +4512,7 @@
         "chain_id": "blumbus_111-1",
         "chain_name": "dymension",
         "endpoints": {
-          "lcd": ["https://blumbus.api.silknodes.io"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4660,7 +4543,7 @@
         "chain_id": "nibiru-testnet-1",
         "chain_name": "nibiru",
         "endpoints": {
-          "lcd": ["https://lcd.testnet-1.nibiru.fi"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4691,7 +4574,7 @@
         "chain_id": "dhobyghaut",
         "chain_name": "fxcore",
         "endpoints": {
-          "lcd": ["https://testnet-fx-rest.functionx.io:1317"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4722,7 +4605,7 @@
         "chain_id": "babajaga-1",
         "chain_name": "chain4energy",
         "endpoints": {
-          "lcd": ["https://lcd-testnet.c4e.io"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4753,10 +4636,7 @@
         "chain_id": "lava-testnet-2",
         "chain_name": "lava",
         "endpoints": {
-          "lcd": [
-            "https://public-rpc.lavanet.xyz/rest",
-            "https://lava.api.liveraven.net"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4787,7 +4667,7 @@
         "chain_id": "buenavista-1",
         "chain_name": "warden",
         "endpoints": {
-          "lcd": ["https://api.buenavista.wardenprotocol.org"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4818,10 +4698,7 @@
         "chain_id": "nillion-chain-testnet-1",
         "chain_name": "nillion",
         "endpoints": {
-          "lcd": [
-            "https://testnet-nillion-api.lavenderfive.com",
-            "https://nillion-testnet-api.polkachu.com"
-          ],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4852,7 +4729,7 @@
         "chain_id": "zig-test-1",
         "chain_name": "zigchain-2",
         "endpoints": {
-          "lcd": ["https://testnet-api.zigchain.com"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4885,7 +4762,9 @@
         "endpoints": {
           "lcd": [
             "https://zigchain-testnet-api.polkachu.com",
-            "https://testnet-api.zigchain.com"
+            "https://testnet-api.zigchain.com",
+            "https://public-zigchain-testnet-lcd.numia.xyz",
+            "https://api-t.zigchain.nodestake.org"
           ],
           "timeout": {
             "lcd": 3000
@@ -4917,7 +4796,7 @@
         "chain_id": "pisco-1",
         "chain_name": "terra-3",
         "endpoints": {
-          "lcd": ["https://pisco-lcd.terra.dev"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4948,7 +4827,7 @@
         "deprecated": true,
         "chain_name": "terra-2",
         "endpoints": {
-          "lcd": ["https://pisco-lcd.terra.dev"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
@@ -4979,7 +4858,7 @@
         "chain_name": "terra",
         "aliases": ["terra classic"],
         "endpoints": {
-          "lcd": ["https://bombay-lcd.terra.dev"],
+          "lcd": [],
           "timeout": {
             "lcd": 3000
           }
