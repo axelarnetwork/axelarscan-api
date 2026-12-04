@@ -5405,7 +5405,7 @@
           "address": "axelar1qxyyfs4jynsmtu2ajjh4lmz2a9drzr6e7gzf2wcz4nc8qt96mlyqk9f6s4"
         },
         "endpoints": {
-          "rpc": ["https://rpc.testnet.arc.network"]
+          "rpc": ["https://rpc.testnet.arc.io"]
         },
         "native_token": {
           "name": "USDC",
@@ -5418,7 +5418,7 @@
         "color": "#2775ca",
         "explorer": {
           "name": "Arc Testnet Explorer",
-          "url": "https://testnet.arcscan.app",
+          "url": "https://explorer.testnet.arc.io",
           "icon": "/logos/explorers/arc.png",
           "block_path": "/block/{block}",
           "address_path": "/address/{address}",
